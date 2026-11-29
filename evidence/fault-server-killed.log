@@ -1,0 +1,8 @@
+2026-11-29T12:16:34.231470763+03:00 [INFO ] [server] GradeService bound in registry localhost:39993
+2026-11-29T12:16:35.118715434+03:00 [INFO ] [server] submitMark KYU001/SPC2401=78 req=1ea92ec4-fdc6-4641-873a-6af331086973
+2026-11-29T12:16:36.026973153+03:00 [WARN ] [client] getMark attempt 1/3 failed | java.rmi.ConnectException: Connection refused to host: 127.0.0.1; nested exception is: 
+	java.net.ConnectException: Connection refused
+2026-11-29T12:16:36.25217994+03:00 [WARN ] [client] getMark attempt 2/3 failed | java.rmi.ConnectException: Connection refused to host: 127.0.0.1; nested exception is: 
+	java.net.ConnectException: Connection refused
+2026-11-29T12:16:36.663020908+03:00 [WARN ] [client] getMark attempt 3/3 failed | java.rmi.ConnectException: Connection refused to host: 127.0.0.1; nested exception is: 
+	java.net.ConnectException: Connection refused

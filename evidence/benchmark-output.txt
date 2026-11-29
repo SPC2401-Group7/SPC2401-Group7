@@ -1,0 +1,6 @@
+LATENCY local=0.029 us  remote=18.2 us  ratio=619x
+THROUGHPUT workers= 1 remote=94.3 rps (10.61 ms)  local=97.9 rps (10.21 ms)
+THROUGHPUT workers= 2 remote=137.0 rps (14.59 ms)  local=144.9 rps (13.80 ms)
+THROUGHPUT workers= 4 remote=240.4 rps (16.62 ms)  local=243.5 rps (16.41 ms)
+THROUGHPUT workers= 8 remote=240.2 rps (33.23 ms)  local=243.8 rps (32.75 ms)
+THROUGHPUT workers=16 remote=242.4 rps (65.74 ms)  local=246.2 rps (64.75 ms)
