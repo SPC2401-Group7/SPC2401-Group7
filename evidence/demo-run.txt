@@ -1,0 +1,31 @@
+
+$ ./run.sh lecturer demo
+submitMark KYU001 SPC2401 78
+submitMark KYU002 SPC2401 64
+submitMark KYU003 SPC2401 91
+getMark KYU001 -> 78
+getMark KYU002 -> 64
+getMark KYU003 -> 91
+publishMarks SPC2401
+(exit code 0)
+
+$ ./run.sh lecturer submit KYU001 SPC2401 150
+REJECTED Mark 150 is outside 0..100
+(exit code 2)
+
+$ ./run.sh student get NOBODY SPC2401
+REJECTED Unknown student: NOBODY
+(exit code 2)
+
+$ ./run.sh student demo KYU003 SPC2401
+subscribe lease=30000
+getMark KYU003 SPC2401 -> 91
+unsubscribe done
+(exit code 0)
+
+--- student KYU001 console ---
+SUBSCRIBED student=KYU001 lease=60000ms
+2026-11-19T03:02:04.623313829Z NOTIFICATION student=KYU001 marks published for SPC2401
+--- student KYU002 console ---
+SUBSCRIBED student=KYU002 lease=60000ms
+2026-11-19T03:02:04.620965146Z NOTIFICATION student=KYU002 marks published for SPC2401

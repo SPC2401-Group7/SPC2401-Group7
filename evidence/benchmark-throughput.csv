@@ -1,0 +1,6 @@
+workers,remote_throughput_rps,remote_mean_ms,local_throughput_rps,local_mean_ms
+1,94.3,10.61,97.9,10.21
+2,137.0,14.59,144.9,13.80
+4,240.4,16.62,243.5,16.41
+8,240.2,33.23,243.8,32.75
+16,242.4,65.74,246.2,64.75
